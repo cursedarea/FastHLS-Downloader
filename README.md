@@ -23,6 +23,12 @@
 
 ---
 
+## 🖥️ Demo
+
+![FastHLS-Downloader CLI help output](docs/demo.svg)
+
+---
+
 ## ⚡ Overview
 
 **FastHLS-Downloader** is a high-speed command-line tool built in Python to capture, decrypt, and assemble HTTP Live Streaming (HLS `.m3u8`) video streams into single playable video files.
