@@ -1,6 +1,6 @@
 """
 FastHLS-Downloader CLI Entrypoint
-Author: loveslaw
+Author: Cherry
 """
 
 import argparse

@@ -1,6 +1,6 @@
 """
 Rich Terminal Interface for FastHLS-Downloader
-Author: loveslaw
+Author: Cherry
 """
 
 from rich.console import Console
@@ -18,7 +18,7 @@ BANNER = """[bold yellow]
   ╚═╝     ╚═╝  ╚═╝╚══════╝   ╚═╝   ╚═╝  ╚═╝╚══════╝╚══════╝
 [/bold yellow]
 [dim cyan]  Multi-Threaded HLS Stream Grabber · AES-128 Decryptor · TS Stitcher[/dim cyan]
-[dim white]  Author: loveslaw | Version: 1.0.0[/dim white]
+[dim white]  Author: Cherry | Version: 1.0.0[/dim white]
 """
 
 

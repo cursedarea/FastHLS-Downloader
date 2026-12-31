@@ -45,7 +45,7 @@ Designed for maximum throughput, FastHLS-Downloader splits media playlists into 
 
 ```bash
 # Clone the repository
-git clone https://github.com/loveslaw/FastHLS-Downloader.git
+git clone https://github.com/cursedarea/FastHLS-Downloader.git
 cd FastHLS-Downloader
 
 # Install dependencies
@@ -108,4 +108,4 @@ python -m pytest tests/ -v
 ## 📜 License
 
 Distributed under the [MIT License](LICENSE).
-Author: **loveslaw**
+Author: **Cherry**
